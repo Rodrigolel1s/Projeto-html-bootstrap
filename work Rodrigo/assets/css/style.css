@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+.cabecalho {
+    background-color: red;
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0px
+}
+.conteudo {
+    background-color: rgb(2, 255, 2);
+}
+.shalala {
+    background-color: yellow;
+    min-height: 40px;
+    max-height: 120px;
+    width: 120px;
+    margin: auto;
+}
+.rodape {
+    background-color: blue;
+    bottom: 0;
+    position: fixed;
+    height: 50px;
+    width: 100%;
+}
